@@ -1,26 +1,13 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Infinity as InfinityIcon, Twitter, Linkedin, Github, Dribbble, Send, Check } from 'lucide-react';
+import { Infinity as InfinityIcon, Twitter, Linkedin, Github } from 'lucide-react';
 
 export default function Footer() {
-  const [email, setEmail] = useState('');
-  const [subscribed, setSubscribed] = useState(false);
-
-  const handleSubscribe = (e) => {
-    e.preventDefault();
-    if (email.trim()) {
-      setSubscribed(true);
-      setEmail('');
-      setTimeout(() => setSubscribed(false), 5000);
-    }
-  };
-
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-navy text-slate-400 border-t border-slate-800">
       {/* Top Footer Section */}
-      <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 lg:gap-8">
+      <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
         
         {/* Brand Column */}
         <div className="lg:col-span-2 space-y-6">
@@ -42,9 +29,6 @@ export default function Footer() {
             </a>
             <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="GitHub">
               <Github className="w-5 h-5" />
-            </a>
-            <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="Dribbble">
-              <Dribbble className="w-5 h-5" />
             </a>
           </div>
         </div>
@@ -70,36 +54,6 @@ export default function Footer() {
             <li><Link to="/about" className="hover:text-white transition-colors">Careers</Link></li>
             <li><Link to="/contact" className="hover:text-white transition-colors">Contact</Link></li>
           </ul>
-        </div>
-
-        {/* Newsletter Column */}
-        <div className="space-y-6">
-          <h4 className="font-sans font-bold text-white text-sm tracking-wider uppercase">Stay Updated</h4>
-          <p className="text-slate-400 font-sans text-sm leading-relaxed">
-            Subscribe to our newsletter to receive insights, tech trends, and agency updates.
-          </p>
-          <form onSubmit={handleSubscribe} className="relative flex items-center">
-            <input
-              type="email"
-              required
-              placeholder="Enter your email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              className="w-full bg-slate-900 border border-slate-800 rounded-button py-2.5 pl-4 pr-12 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-primary transition-colors font-sans"
-            />
-            <button
-              type="submit"
-              className="absolute right-1.5 bg-primary hover:bg-primary-hover text-white p-1.5 rounded-button transition-colors focus:outline-none"
-              aria-label="Subscribe"
-            >
-              {subscribed ? <Check className="w-4 h-4 text-white" /> : <Send className="w-4 h-4" />}
-            </button>
-          </form>
-          {subscribed && (
-            <span className="text-xs text-primary font-sans block animate-pulse">
-              Subscribed successfully! Thank you.
-            </span>
-          )}
         </div>
 
       </div>

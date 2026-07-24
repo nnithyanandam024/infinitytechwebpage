@@ -10,34 +10,34 @@ export default function About() {
 
   const team = [
     {
-      name: 'Nithyanandan K',
-      role: 'CEO & Founder',
-      bio: 'Ex-Lead Software Engineer at AWS. 12+ years building distributed cloud products and scale-up engineering teams.',
-      initials: 'NK',
+      name: 'Suganth G',
+      role: 'Lead Frontend Developer',
+      bio: 'Expert in modern React ecosystem, interactive UI architecture, and high-performance web applications.',
+      initials: 'SG',
       linkedin: 'https://linkedin.com',
       github: 'https://github.com'
     },
     {
-      name: 'Sarah Chen',
-      role: 'CTO & Head of Engineering',
-      bio: 'Deep tech enthusiast, passionate about React architectures and serverless backend setups. Formerly Netflix.',
-      initials: 'SC',
+      name: 'Mithun R S',
+      role: 'Full Stack Developer',
+      bio: 'Specialist in end-to-end web setups, microservices, database design, and scalable client-server pipelines.',
+      initials: 'MR',
       linkedin: 'https://linkedin.com',
       github: 'https://github.com'
     },
     {
-      name: 'Marcus Brody',
-      role: 'Head of UI/UX & Design Systems',
-      bio: 'Interaction engineer and Figma expert. Believer in strict typography grids, design tokens, and smooth motion.',
-      initials: 'MB',
+      name: 'Sabareesh S S',
+      role: 'Backend & Cloud Developer',
+      bio: 'Focuses on serverless backends, REST/GraphQL APIs, cloud infrastructure, and DevOps automation.',
+      initials: 'SS',
       linkedin: 'https://linkedin.com',
       github: 'https://github.com'
     },
     {
-      name: 'Jessica Vance',
-      role: 'Principal Cloud Architect',
-      bio: 'Kubernetes wizard and Terraform contributor. Specializes in multi-region failovers and auto-scaling logic.',
-      initials: 'JV',
+      name: 'Nithyanandam N',
+      role: 'Core Developer & Tech Lead',
+      bio: 'Drives technical vision, system architecture, performance optimization, and developer workflow rigor.',
+      initials: 'NN',
       linkedin: 'https://linkedin.com',
       github: 'https://github.com'
     }
@@ -45,34 +45,34 @@ export default function About() {
 
   const milestones = [
     {
-      year: '2018',
+      year: '2025',
       title: 'Agency Founded',
-      desc: 'Infinity Technologies was founded by Nithyanandan K in Seattle with a mission to deliver premium-grade custom software products for fast-growing companies.',
-      details: 'Started as a team of 3 engineers in a co-working space. Delivered our first 5 web applications.'
+      desc: 'Infinity Technologies was established by Suganth G, Mithun R S, Sabareesh S S, and Nithyanandam N with a mission to deliver modern digital products.',
+      details: 'Assembled a core team of 4 dedicated developers, laying down foundational design systems and dev pipelines.'
     },
     {
-      year: '2020',
-      title: 'Series A Tech Partnerships',
-      desc: 'Partnered with two major venture capital firms to act as the primary technology execution partner for their portfolio startups.',
-      details: 'Grew the team to 12 engineers. Developed core proprietary dashboard layout modules.'
-    },
-    {
-      year: '2022',
-      title: 'Global Expansion & Remote Ops',
-      desc: 'Opened offices in Chennai, India and transitioned to an office-hybrid engineering model, securing global talent.',
-      details: 'Began supporting global enterprise architectures, cutting cloud costs and establishing CI/CD pipelines.'
-    },
-    {
-      year: '2024',
-      title: '150+ Digital Products Built',
-      desc: 'Milestone achievement of shipping over 150 production-grade digital web/mobile applications globally.',
-      details: 'Awarded Top Product Development Agency by regional reviews. Built custom design system tokens.'
+      year: '2025',
+      title: 'First Client Deployments',
+      desc: 'Delivered initial high-impact web apps and cloud integrations for fast-growing startup clients.',
+      details: 'Built custom React dashboard components and automated serverless backend infrastructure.'
     },
     {
       year: '2026',
-      title: 'AI Engineering & Next-Gen Frameworks',
-      desc: 'Launched our dedicated AI integration consulting branch to deploy fine-tuned local models and agentic pipelines.',
-      details: 'Pioneered next-gen reactive systems using bleeding-edge React architectures.'
+      title: 'Cloud & AI Expansion',
+      desc: 'Expanded agency service offerings to include custom AI integrations, local agent workflows, and cloud DevOps.',
+      details: 'Achieved 100% on-time delivery across all client sprints with zero production downtime.'
+    },
+    {
+      year: '2026',
+      title: '15+ Products Shipped',
+      desc: 'Successfully engineered and shipped over 15 production web and mobile platforms.',
+      details: 'Recognized for clean codebases, sub-100ms response times, and exceptional UX design standards.'
+    },
+    {
+      year: '2026',
+      title: 'Next-Gen Ecosystem',
+      desc: 'Pioneering reactive frontend architecture and AI-driven full-stack development workflows.',
+      details: 'Setting up new technology partnerships for upcoming enterprise client integrations.'
     }
   ];
 
@@ -182,10 +182,10 @@ export default function About() {
       {/* Team Grid Section */}
       <section className="max-w-7xl mx-auto px-6 py-20 md:py-28 space-y-16">
         <div className="text-center space-y-4">
-          <Badge variant="primary">Team Members</Badge>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-navy">Meet our leadership</h2>
+          <Badge variant="primary">Core Team</Badge>
+          <h2 className="text-3xl md:text-4xl font-extrabold text-navy">Meet our developers</h2>
           <p className="text-body text-base font-sans max-w-md mx-auto">
-            Experienced engineers and digital product leads passionate about crafting performant software.
+            Four dedicated developers crafting fast, performant, and modern digital applications.
           </p>
         </div>
 

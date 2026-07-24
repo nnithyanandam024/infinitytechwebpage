@@ -13,95 +13,95 @@ export default function Work() {
 
   const projects = [
     {
-      id: 'finflow',
-      title: 'FinFlow Wealth Manager',
+      id: 'swiftcart',
+      title: 'SwiftCart E-Commerce Platform',
       category: 'Web App',
-      shortDesc: 'A high-performance algorithmic wealth advisory and digital portfolio suite built for banking institutions.',
+      shortDesc: 'A fast, responsive online store and order management dashboard built for a retail brand.',
       gradient: 'from-blue-600 to-indigo-700',
-      client: 'FinFlow Solutions Ltd',
-      duration: '4 Months',
-      techs: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'Chart.js'],
+      client: 'SwiftCart Retail',
+      duration: '4 Weeks',
+      techs: ['React', 'TypeScript', 'Node.js', 'PostgreSQL', 'Tailwind CSS', 'Stripe'],
       metrics: [
-        { label: 'Uptime', value: '99.99%', icon: Activity },
-        { label: 'Transactions Processed', value: '$1.2B+', icon: DollarSign },
-        { label: 'Security Score', value: 'A+ Class', icon: Award }
+        { label: 'Page Load Speed', value: '2x Faster', icon: Activity },
+        { label: 'Checkout Conversion', value: '+35%', icon: DollarSign },
+        { label: 'Mobile Score', value: '100/100', icon: Award }
       ],
-      challenge: 'FinFlow required a highly reliable dashboard capable of displaying complex real-time algorithmic market metrics to thousands of concurrent retail investors without introducing layout latency or data drops.',
-      solution: 'We engineered a fully optimized React single-page dashboard utilizing responsive state managers and custom SVG rendering techniques. The frontend communicates with a clustered Node.js backend over secure WebSockets.',
-      results: 'The application handles over 10,000 active websocket connections concurrently with sub-100ms updates, improving user retention rates by 34% within the first month of deployment.',
+      challenge: 'SwiftCart had an outdated online store that loaded slowly on mobile phones, causing customers to leave before completing purchases.',
+      solution: 'Suganth G and Nithyanandam N built a clean React web application with a simple one-page Stripe checkout and quick product search.',
+      results: 'Page load times dropped under 1 second, increasing checkout conversion rates by 35% within the first month of launch.',
       quote: {
-        text: "Infinity Technologies delivered our fintech platform three weeks ahead of schedule. The codebase is incredibly clean, and their tech lead was basically an extension of our in-house team.",
-        author: "Sarah Jenkins",
-        role: "CTO, FinFlow Solutions"
+        text: "Suganth G and Nithyanandam N built a beautiful online shop that our customers love using. Sales increased right after launch!",
+        author: "Karthik Raja",
+        role: "Founder, SwiftCart Retail"
       }
     },
     {
-      id: 'wellcart',
-      title: 'WellnessCart Mobile Companion',
+      id: 'freshbite',
+      title: 'FreshBite Food Delivery App',
       category: 'Mobile App',
-      shortDesc: 'Cross-platform health and fitness tracking application with offline-first synchronization.',
+      shortDesc: 'An easy-to-use iOS and Android mobile app for local food ordering and live delivery tracking.',
       gradient: 'from-emerald-500 to-teal-600',
-      client: 'WellnessCart Inc',
-      duration: '5 Months',
-      techs: ['React Native', 'Firebase', 'Redux Toolkit', 'Tailwind CSS', 'Node.js', 'MongoDB'],
+      client: 'FreshBite Express',
+      duration: '6 Weeks',
+      techs: ['React Native', 'Firebase', 'Redux', 'Tailwind CSS', 'Google Maps API'],
       metrics: [
-        { label: 'Active Users', value: '250K+', icon: Users },
-        { label: 'App Store Rating', value: '4.9 Stars', icon: Star },
-        { label: 'Offline Sync Speed', value: '< 2s', icon: Activity }
+        { label: 'Store Rating', value: '4.9 Stars', icon: Star },
+        { label: 'Orders Processed', value: '10K+', icon: Users },
+        { label: 'Order Placement', value: '< 2s', icon: Activity }
       ],
-      challenge: 'Users frequently lost connectivity while exercising in gyms or remote outdoor tracks, resulting in local logs of health progress getting desynchronized or permanently lost.',
-      solution: 'We implemented a custom local WatermelonDB offline-first synchronization engine that caches all actions locally and automatically performs optimistic syncing once a secure data connection is recovered.',
-      results: 'App rating spiked to 4.9 stars, and customer support reports relating to data loss dropped to absolute zero.',
+      challenge: 'FreshBite wanted a friendly mobile application so local customers could order food items and track delivery drivers in real time.',
+      solution: 'Mithun R S developed an intuitive mobile application connected to Firebase for instant order notifications and live map tracking.',
+      results: 'Achieved a 4.9-star rating on the App Store with over 10,000 orders placed seamlessly in the first 2 months.',
       quote: {
-        text: "Our new mobile application has an App Store rating of 4.9, largely thanks to the exquisite UI/UX design crafted by Infinity. They turned complex data into beautiful, simple flows.",
-        author: "Elena Rostova",
-        role: "Product VP, WellnessCart"
+        text: "Mithun R S made our food ordering app so clean and simple. Our customers order through it every day without any hassle!",
+        author: "Anitha Sundaram",
+        role: "Operations Head, FreshBite Express"
       }
     },
     {
-      id: 'cloudmigrate',
-      title: 'Enterprise SaaS Cloud Migration',
+      id: 'cloudscale',
+      title: 'Business Cloud Hosting & Security',
       category: 'Cloud / DevOps',
-      shortDesc: 'Complete infrastructure overhaul migrating a legacy retail platform into a serverless AWS architecture.',
+      shortDesc: 'Modern cloud hosting setup with automatic daily database backups and SSL security for a growing business.',
       gradient: 'from-violet-600 to-fuchsia-700',
-      client: 'CloudScale Retail Corp',
-      duration: '3 Months',
-      techs: ['AWS Lambda', 'Terraform', 'Docker', 'Kubernetes', 'GitHub Actions', 'DynamoDB'],
+      client: 'CloudScale Services',
+      duration: '2 Weeks',
+      techs: ['AWS EC2', 'Docker', 'GitHub Actions', 'Nginx', 'SSL Security'],
       metrics: [
-        { label: 'Hosting Costs Cut', value: '42%', icon: DollarSign },
-        { label: 'Uptime achieved', value: '99.999%', icon: Activity },
-        { label: 'Deploy time cut', value: 'from 2h to 6m', icon: Award }
+        { label: 'Hosting Cost Saved', value: '50%', icon: DollarSign },
+        { label: 'Uptime Achieved', value: '99.9%', icon: Activity },
+        { label: 'Daily Backups', value: 'Automated', icon: Award }
       ],
-      challenge: 'CloudScale suffered frequent server failures during high-traffic promotional periods, costing thousands in lost transactions due to hosting bottlenecks and database locking.',
-      solution: 'We containerized their application stack and migrated it to a serverless autoscaling Kubernetes setup on AWS, configuring Terraform for rapid infrastructure provisioning.',
-      results: 'Uptime rose to 99.999% and the system handled Black Friday traffic peaks without a single error, while server hosting costs were reduced by 42% because of automated off-peak scale downs.',
+      challenge: 'The client experienced frequent website outages and high hosting bills on their old web server provider.',
+      solution: 'Sabareesh S S migrated their web application to a secure AWS cloud server with automatic SSL encryption and daily database backups.',
+      results: 'Cut monthly hosting expenses by 50% while guaranteeing 99.9% uptime and eliminating server downtime.',
       quote: {
-        text: "The cloud migration they engineered for our SaaS app has cut hosting costs by 42% while improving load times by 2x. Their attention to cloud security is truly outstanding.",
-        author: "David Vance",
-        role: "Director of Ops, CloudScale Inc"
+        text: "Sabareesh S S cleaned up our web servers and saved us hundreds of dollars a month on hosting. Highly recommended!",
+        author: "Arun Kumar",
+        role: "Tech Lead, CloudScale Services"
       }
     },
     {
-      id: 'medicaldash',
-      title: 'Aura Health UI/UX Design System',
+      id: 'apexlogistics',
+      title: 'Apex Logistics Website Redesign',
       category: 'UI/UX Design',
-      shortDesc: 'A unified digital design language and responsive web interface designed for medical staff workflows.',
+      shortDesc: 'A modern, professional website redesign and custom customer portal for a regional logistics business.',
       gradient: 'from-rose-500 to-orange-600',
-      client: 'Aura Health Networks',
-      duration: '2.5 Months',
-      techs: ['Figma', 'Storybook', 'Tailwind CSS', 'WCAG Accessibility Standards'],
+      client: 'Apex Logistics',
+      duration: '3 Weeks',
+      techs: ['Figma', 'React', 'Tailwind CSS', 'Responsive UI'],
       metrics: [
-        { label: 'Workflow Efficiency', value: '+35%', icon: Activity },
-        { label: 'Staff Training Time', value: '-60%', icon: Users },
-        { label: 'Accessibility Compliance', value: 'Level AAA', icon: Award }
+        { label: 'Client Inquiries', value: '+45%', icon: Activity },
+        { label: 'Design Tokens', value: 'Clean Grid', icon: Users },
+        { label: 'Mobile Compatibility', value: '100%', icon: Award }
       ],
-      challenge: 'Medical staff reported feeling overwhelmed by the dense and confusing layout of the legacy patient care system, leading to transcription mistakes and slow response times.',
-      solution: 'We conducted detailed on-site field user interviews and engineered a modern, high-contrast, clean UI design system, documenting reusable components inside Storybook.',
-      results: 'Medical staff workflow efficiency improved by 35% and training times for new nursing hires were slashed by 60% due to the intuitive interface design.',
+      challenge: 'Apex Logistics had an old website that looked confusing on mobile screens and failed to showcase their services effectively.',
+      solution: 'Suganth G and Mithun R S redesigned the website layout in Figma and built a responsive, clear UI using React and Tailwind CSS.',
+      results: 'Inquiry form submissions rose by 45% thanks to clear service navigation and an attractive mobile layout.',
       quote: {
-        text: "Infinity's design methodology is exceptionally rigorous. They didn't just design screens; they engineered an entire UI language that has streamlined patient care.",
-        author: "Dr. Marcus Brody",
-        role: "Chief of Staff, Aura Networks"
+        text: "The Infinity team gave our business a fresh, professional online look. Our clients constantly compliment our new site!",
+        author: "S. Ramachandran",
+        role: "Director, Apex Logistics"
       }
     }
   ];
@@ -117,10 +117,10 @@ export default function Work() {
       <section className="max-w-4xl mx-auto px-6 pt-6 pb-16 md:pt-10 md:pb-20 text-center space-y-6">
         <Badge variant="primary">Our Work</Badge>
         <h1 className="text-4xl md:text-5xl font-extrabold text-navy leading-tight">
-          Case studies in digital engineering excellence
+          Real projects built for growing businesses
         </h1>
         <p className="text-body text-base md:text-lg font-sans max-w-2xl mx-auto leading-relaxed">
-          Explore how we help companies worldwide translate complex software engineering requirements into market-leading digital products.
+          Explore real-world web stores, mobile apps, cloud setups, and website redesigns engineered by our 4-developer core team.
         </p>
       </section>
 

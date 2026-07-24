@@ -20,7 +20,7 @@ export default function Blog() {
       excerpt: 'React 19 introduces automatic memoization. Learn how the new compiler eliminates the need for useMemo and useCallback hooks.',
       date: 'July 12, 2026',
       readTime: '6 min read',
-      author: 'Sarah Chen (CTO)',
+      author: 'Suganth G (Lead Developer)',
       gradient: 'from-blue-600 to-indigo-700',
       content: `
 ### The Era of Manual Optimization is Ending
@@ -68,7 +68,7 @@ By removing the manual optimization burden, developers can write cleaner code wh
       excerpt: 'How syncing Figma variables to Tailwind config streamlines frontend developer workflows and reduces visual QA time.',
       date: 'June 28, 2026',
       readTime: '5 min read',
-      author: 'Marcus Brody (Head of UI/UX)',
+      author: 'Mithun R S (Full Stack Developer)',
       gradient: 'from-rose-500 to-orange-600',
       content: `
 ### The Gap Between Design and Engineering
@@ -98,7 +98,7 @@ With design tokens in place, any visual change in Figma updates the code instant
       excerpt: 'Avoid staging drifts. Learn how to configure locked remote states, module configurations, and auto-scaling security rules.',
       date: 'May 14, 2026',
       readTime: '8 min read',
-      author: 'Jessica Vance (Cloud Lead)',
+      author: 'Sabareesh S S (Backend & Cloud Dev)',
       gradient: 'from-violet-600 to-fuchsia-700',
       content: `
 ### Staging Drift: The Silent Killer of DevOps
@@ -125,27 +125,26 @@ Ensure every provisioned server has standard metadata tags (e.g. \`Environment\`
     },
     {
       id: 'agency-metrics',
-      title: 'Infinity Technologies Named Top Development Agency of 2026',
+      title: 'Introducing Infinity Technologies: A Modern Engineering Agency',
       category: 'Agency News',
-      excerpt: 'We are honored to be named a leading custom software development agency. Read our letter of appreciation and vision for the future.',
+      excerpt: 'We are thrilled to announce the launch of Infinity Technologies. Read about our vision, core values, and team of developers.',
       date: 'April 02, 2026',
       readTime: '3 min read',
-      author: 'Nithyanandan K (CEO)',
+      author: 'Nithyanandam N (Tech Lead)',
       gradient: 'from-emerald-500 to-teal-600',
       content: `
-### A Letter of Appreciation from our Founder
-We are thrilled to announce that Infinity Technologies has been recognized as a top custom software development agency in the 2026 Industry Reviews. 
+### A Message from Our Core Team
+We are thrilled to announce the official launch of Infinity Technologies as a fresh, modern software engineering agency founded by Suganth G, Mithun R S, Sabareesh S S, and Nithyanandam N.
 
-First and foremost, I want to thank our engineering and design teams. Their technical rigor, commercial mindset, and commitment to clean codebases are the reasons we stand here today. 
-
-Second, we are immensely grateful to our clients. Thank you for trusting us with your core digital platforms and architectural backbones.
+Our team brings deep expertise across modern frontend ecosystems, robust backend microservices, cloud DevOps, and AI integrations. We established Infinity Technologies to deliver high-performance software with zero latency and clean code architecture.
 
 ---
 
-### Our Vision for the Future
-As we head into the second half of 2026, we are expanding our focus in two key areas:
-1. **Local Agentic AI Operations**: Helping enterprises run local LLMs and agent pipelines securely in-house to automate complex customer support and backend workflows.
-2. **Serverless Infrastructure Auditing**: Continuous auditing suites to automatically detect cloud resource wastage and optimize container clusters.
+### Our Vision & Core Principles
+As a nimble team of 4 expert developers, we operate with maximum transparency and speed:
+1. **Direct Developer Communication**: Speak directly with the developers writing your code.
+2. **Bleeding-Edge Tech Stack**: Building with React 19, Vite, Tailwind, Node.js, and Serverless Cloud.
+3. **Uncompromising Technical Rigor**: Automated testing, strict design tokens, and sub-100ms API benchmarks.
 
 Thank you for being part of our journey!
       `

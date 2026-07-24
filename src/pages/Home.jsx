@@ -16,17 +16,17 @@ export default function Home() {
   ];
 
   const stats = [
-    { value: '150+', label: 'Projects Completed' },
-    { value: '99.2%', label: 'Client Satisfaction' },
-    { value: '25+', label: 'Expert Engineers' },
-    { value: '8+', label: 'Years in Business' }
+    { value: '15+', label: 'Projects Shipped' },
+    { value: '100%', label: 'On-Time Delivery' },
+    { value: '4', label: 'Core Developers' },
+    { value: '99.9%', label: 'Uptime Achieved' }
   ];
 
   const features = [
-    { title: 'Agile Framework', desc: 'Sprints, weekly demos, and transparent backlogs mean you are always in complete control.', icon: Zap },
-    { title: 'Security First', desc: 'We build with SOC2 compliance guidelines, performing regular automated penetration testing.', icon: Shield },
-    { title: 'Data-Driven Design', desc: 'Our visual interfaces are engineered based on analytical user behavior insights.', icon: Layers },
-    { title: 'Dedicated Tech Leads', desc: 'Direct daily channels to a senior engineer who knows your codebase inside out.', icon: Users }
+    { title: 'Agile Developer Sprints', desc: 'Direct daily access to our 4-developer core engineering team with weekly demos and live drops.', icon: Zap },
+    { title: 'Security First', desc: 'We build with strict code reviews, SOC2 compliance guidelines, and continuous automated security checks.', icon: Shield },
+    { title: 'Modern Tech Stack', desc: 'High-performance applications built on React, Vite, Node.js, and serverless cloud clusters.', icon: Layers },
+    { title: 'Dedicated Tech Leads', desc: 'Direct channels to Suganth G, Mithun R S, Sabareesh S S, and Nithyanandam N for seamless collaboration.', icon: Users }
   ];
 
   return (
@@ -176,21 +176,21 @@ export default function Home() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               {
-                quote: "Infinity Technologies delivered our fintech platform three weeks ahead of schedule. The codebase is incredibly clean, and their tech lead was basically an extension of our in-house team.",
-                author: "Sarah Jenkins",
-                role: "CTO, FinFlow Solutions",
+                quote: "Suganth G and Nithyanandam N built our e-commerce store ahead of schedule. The site is super fast on mobile, and our checkouts increased significantly right after launch.",
+                author: "Karthik Raja",
+                role: "Founder, SwiftCart Retail",
                 rating: 5
               },
               {
-                quote: "The cloud migration they engineered for our SaaS app has cut hosting costs by 42% while improving load times by 2x. Their attention to cloud security is truly outstanding.",
-                author: "David Vance",
-                role: "Director of Ops, CloudScale Inc",
+                quote: "Sabareesh S S migrated our website servers to AWS smoothly. Server crashes stopped completely, and our hosting bills were cut by half.",
+                author: "Arun Kumar",
+                role: "Tech Lead, CloudScale Services",
                 rating: 5
               },
               {
-                quote: "Our new mobile application has an App Store rating of 4.9, largely thanks to the exquisite UI/UX design crafted by Infinity. They turned complex data into beautiful, simple flows.",
-                author: "Elena Rostova",
-                role: "Product VP, WellnessCart",
+                quote: "Mithun R S made our food delivery app extremely smooth and intuitive. Orders are tracked in real-time without any glitches, and our customers love it.",
+                author: "Anitha Sundaram",
+                role: "Operations Head, FreshBite Express",
                 rating: 5
               }
             ].map((test, index) => (
