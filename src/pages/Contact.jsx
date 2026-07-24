@@ -119,16 +119,16 @@ export default function Contact() {
               </div>
             </div>
 
-            {/* Phone */}
+            {/* Phone / Direct Messaging */}
             <div className="flex items-start space-x-4">
               <div className="bg-primary-tint p-3 rounded-xl flex-shrink-0 text-primary">
                 <Phone className="w-5 h-5" />
               </div>
               <div className="font-sans space-y-1">
-                <div className="text-xs font-bold text-navy uppercase tracking-wider">Operations Desk</div>
-                <a href="tel:+12065550199" className="text-sm text-body font-semibold">
-                  +1 (206) 555-0199
-                </a>
+                <div className="text-xs font-bold text-navy uppercase tracking-wider">Developer Desk</div>
+                <span className="text-sm text-body font-semibold">
+                  Direct Slack & Email Channels
+                </span>
               </div>
             </div>
 
@@ -138,7 +138,7 @@ export default function Contact() {
                 <Clock className="w-4 h-4" />
               </div>
               <div className="text-xs text-slate-400 font-sans leading-relaxed">
-                Our core operational hours are 8:00 AM – 6:00 PM PST. Direct daily Slack/Discord channels available for client teams.
+                Our core operational hours are 8:00 AM – 6:00 PM PST. Direct developer communication channels available for all client projects.
               </div>
             </div>
           </div>
@@ -206,7 +206,6 @@ export default function Contact() {
                       className={`w-full bg-slate-50 border rounded-button py-3 px-4 text-sm font-sans focus:outline-none focus:bg-white transition-colors text-navy ${
                         errors.name ? 'border-red-500 focus:border-red-500' : 'border-border focus:border-primary'
                       }`}
-                      placeholder="e.g. John Doe"
                     />
                     {errors.name && (
                       <span className="text-xs text-red-500 font-sans flex items-center mt-1">
@@ -231,7 +230,6 @@ export default function Contact() {
                       className={`w-full bg-slate-50 border rounded-button py-3 px-4 text-sm font-sans focus:outline-none focus:bg-white transition-colors text-navy ${
                         errors.email ? 'border-red-500 focus:border-red-500' : 'border-border focus:border-primary'
                       }`}
-                      placeholder="e.g. john@company.com"
                     />
                     {errors.email && (
                       <span className="text-xs text-red-500 font-sans flex items-center mt-1">
@@ -253,7 +251,6 @@ export default function Contact() {
                       value={formData.company}
                       onChange={handleInputChange}
                       className="w-full bg-slate-50 border border-border rounded-button py-3 px-4 text-sm font-sans focus:outline-none focus:bg-white focus:border-primary transition-colors text-navy"
-                      placeholder="e.g. Acme Corp"
                     />
                   </div>
 
@@ -272,7 +269,6 @@ export default function Contact() {
                       className={`w-full bg-slate-50 border rounded-button py-3 px-4 text-sm font-sans focus:outline-none focus:bg-white transition-colors text-navy resize-none ${
                         errors.message ? 'border-red-500 focus:border-red-500' : 'border-border focus:border-primary'
                       }`}
-                      placeholder="Tell us about your project requirements, goals, and timeline..."
                     />
                     {errors.message && (
                       <span className="text-xs text-red-500 font-sans flex items-center mt-1">
