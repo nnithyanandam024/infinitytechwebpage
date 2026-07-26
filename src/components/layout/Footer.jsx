@@ -78,9 +78,9 @@ export default function Footer() {
           &copy; {currentYear} Infinity Technologies LLC. All rights reserved.
         </div>
         <div className="flex space-x-6">
-          <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>
-          <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
-          <a href="#" className="hover:text-white transition-colors">Cookie Settings</a>
+          <Link to="/privacy" className="hover:text-white transition-colors">Privacy Policy</Link>
+          <Link to="/terms" className="hover:text-white transition-colors">Terms of Service</Link>
+          <Link to="/cookies" className="hover:text-white transition-colors">Cookie Settings</Link>
         </div>
       </div>
     </footer>
