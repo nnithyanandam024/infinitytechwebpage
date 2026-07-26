@@ -3,6 +3,7 @@ import cors from 'cors';
 import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import nodemailer from 'nodemailer';
 
 dotenv.config();
 
@@ -32,7 +33,7 @@ app.get('/api/health', (req, res) => {
 const RECIPIENT_EMAIL = process.env.CONTACT_RECIPIENT_EMAIL || 'infinitytechnologies26@gmail.com';
 const CONTACT_PHONE = process.env.CONTACT_PHONE || '+91 93618 72943';
 
-app.post('/api/contact', (req, res) => {
+app.post('/api/contact', async (req, res) => {
   const { name, email, company, message } = req.body;
 
   // Input validation
@@ -62,9 +63,49 @@ app.post('/api/contact', (req, res) => {
   inquiries.push(newInquiry);
   console.log(`[API /contact] New Inquiry Received for ${RECIPIENT_EMAIL}:`, newInquiry);
 
+  const smtpUser = process.env.SMTP_USER || process.env.GMAIL_USER;
+  const smtpPass = process.env.SMTP_PASS || process.env.GMAIL_APP_PASSWORD;
+  let emailSent = false;
+
+  if (smtpUser && smtpPass) {
+    try {
+      const transporter = nodemailer.createTransport({
+        host: process.env.SMTP_HOST || 'smtp.gmail.com',
+        port: parseInt(process.env.SMTP_PORT || '587'),
+        secure: process.env.SMTP_SECURE === 'true',
+        auth: { user: smtpUser, pass: smtpPass }
+      });
+
+      await transporter.sendMail({
+        from: `"Infinity Tech Website" <${smtpUser}>`,
+        to: RECIPIENT_EMAIL,
+        replyTo: email,
+        subject: `[New Inquiry] ${name} - ${company || 'Infinity Tech Contact'}`,
+        html: `
+          <div style="font-family: Arial, sans-serif; padding: 20px; color: #1e293b;">
+            <h2 style="color: #2563eb;">New Project Inquiry Received</h2>
+            <p><strong>Name:</strong> ${name}</p>
+            <p><strong>Sender Email:</strong> <a href="mailto:${email}">${email}</a></p>
+            <p><strong>Company:</strong> ${company || 'N/A'}</p>
+            <p><strong>Inquiry ID:</strong> ${newInquiry.id}</p>
+            <hr style="border: 1px solid #e2e8f0; margin: 20px 0;" />
+            <p><strong>Message:</strong></p>
+            <blockquote style="background: #f8fafc; padding: 15px; border-left: 4px solid #2563eb; margin: 0;">
+              ${message.replace(/\n/g, '<br/>')}
+            </blockquote>
+          </div>
+        `
+      });
+      emailSent = true;
+      console.log(`[API /contact] Email sent successfully to ${RECIPIENT_EMAIL}`);
+    } catch (err) {
+      console.error(`[API /contact] Failed to dispatch email via Nodemailer:`, err);
+    }
+  }
+
   return res.status(201).json({
     success: true,
-    message: `Inquiry received successfully! Notification sent to ${RECIPIENT_EMAIL}. Our team will contact you shortly.`,
+    message: `Inquiry received successfully! ${emailSent ? 'Email notification sent to ' + RECIPIENT_EMAIL : 'Our team will contact you shortly.'}`,
     inquiryId: newInquiry.id
   });
 });
