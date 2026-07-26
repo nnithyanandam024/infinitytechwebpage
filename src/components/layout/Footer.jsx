@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Infinity as InfinityIcon, Twitter, Linkedin, Github } from 'lucide-react';
+import { Infinity as InfinityIcon, Twitter, Linkedin, Github, Mail, Phone } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -20,7 +20,21 @@ export default function Footer() {
           <p className="text-slate-400 font-sans max-w-sm text-sm leading-relaxed">
             We build state-of-the-art software solutions that empower forward-thinking businesses. Let's engineer the future of your digital experiences.
           </p>
-          <div className="flex items-center space-x-4">
+          <div className="space-y-2 text-sm font-sans">
+            <div className="flex items-center space-x-2">
+              <Mail className="w-4 h-4 text-primary" />
+              <a href="mailto:Infinitytechnologies26@gmail.com" className="hover:text-white transition-colors">
+                Infinitytechnologies26@gmail.com
+              </a>
+            </div>
+            <div className="flex items-center space-x-2">
+              <Phone className="w-4 h-4 text-primary" />
+              <a href="tel:+919361872943" className="hover:text-white transition-colors">
+                +91 93618 72943
+              </a>
+            </div>
+          </div>
+          <div className="flex items-center space-x-4 pt-2">
             <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="Twitter">
               <Twitter className="w-5 h-5" />
             </a>

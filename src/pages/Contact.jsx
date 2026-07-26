@@ -113,8 +113,8 @@ export default function Contact() {
               </div>
               <div className="font-sans space-y-1">
                 <div className="text-xs font-bold text-navy uppercase tracking-wider">Client Inquiries</div>
-                <a href="mailto:inquire@infinitytech.com" className="text-sm text-primary font-bold hover:underline">
-                  inquire@infinitytech.com
+                <a href="mailto:Infinitytechnologies26@gmail.com" className="text-sm text-primary font-bold hover:underline">
+                  Infinitytechnologies26@gmail.com
                 </a>
               </div>
             </div>
@@ -125,10 +125,10 @@ export default function Contact() {
                 <Phone className="w-5 h-5" />
               </div>
               <div className="font-sans space-y-1">
-                <div className="text-xs font-bold text-navy uppercase tracking-wider">Developer Desk</div>
-                <span className="text-sm text-body font-semibold">
-                  Direct Slack & Email Channels
-                </span>
+                <div className="text-xs font-bold text-navy uppercase tracking-wider">Mobile / Phone Contact</div>
+                <a href="tel:+919361872943" className="text-sm text-primary font-bold hover:underline block">
+                  +91 93618 72943
+                </a>
               </div>
             </div>
 

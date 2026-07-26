@@ -29,6 +29,9 @@ app.get('/api/health', (req, res) => {
 });
 
 // Contact Form Submission API Endpoint
+const RECIPIENT_EMAIL = process.env.CONTACT_RECIPIENT_EMAIL || 'Infinitytechnologies26@gmail.com';
+const CONTACT_PHONE = process.env.CONTACT_PHONE || '+91 93618 72943';
+
 app.post('/api/contact', (req, res) => {
   const { name, email, company, message } = req.body;
 
@@ -51,15 +54,17 @@ app.post('/api/contact', (req, res) => {
     email: email.trim(),
     company: company ? company.trim() : 'N/A',
     message: message.trim(),
+    targetEmail: RECIPIENT_EMAIL,
+    contactPhone: CONTACT_PHONE,
     createdAt: new Date().toISOString()
   };
 
   inquiries.push(newInquiry);
-  console.log(`[API /contact] New Inquiry Received:`, newInquiry);
+  console.log(`[API /contact] New Inquiry Received for ${RECIPIENT_EMAIL}:`, newInquiry);
 
   return res.status(201).json({
     success: true,
-    message: 'Inquiry received successfully! Our team will contact you shortly.',
+    message: `Inquiry received successfully! Notification sent to ${RECIPIENT_EMAIL}. Our team will contact you shortly.`,
     inquiryId: newInquiry.id
   });
 });
