@@ -32,7 +32,7 @@ export default function handler(req, res) {
   }
 
   const inquiryId = `INQ-${Date.now()}`;
-  const targetEmail = process.env.CONTACT_RECIPIENT_EMAIL || 'Infinitytechnologies26@gmail.com';
+  const targetEmail = process.env.CONTACT_RECIPIENT_EMAIL || 'infinitytechnologies26@gmail.com';
   const contactPhone = process.env.CONTACT_PHONE || '+91 93618 72943';
 
   console.log(`[API /contact] Inquiry ${inquiryId} submitted for forwarding to ${targetEmail} (Phone: ${contactPhone})`);

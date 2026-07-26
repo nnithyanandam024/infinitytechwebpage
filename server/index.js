@@ -29,7 +29,7 @@ app.get('/api/health', (req, res) => {
 });
 
 // Contact Form Submission API Endpoint
-const RECIPIENT_EMAIL = process.env.CONTACT_RECIPIENT_EMAIL || 'Infinitytechnologies26@gmail.com';
+const RECIPIENT_EMAIL = process.env.CONTACT_RECIPIENT_EMAIL || 'infinitytechnologies26@gmail.com';
 const CONTACT_PHONE = process.env.CONTACT_PHONE || '+91 93618 72943';
 
 app.post('/api/contact', (req, res) => {
