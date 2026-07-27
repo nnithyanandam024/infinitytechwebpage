@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle, Clock, Globe } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle2, AlertCircle, Clock, Globe, Twitter } from 'lucide-react';
 import Badge from '../components/ui/Badge';
 import Card from '../components/ui/Card';
 import Button from '../components/ui/Button';
@@ -128,6 +128,19 @@ export default function Contact() {
                 <div className="text-xs font-bold text-navy uppercase tracking-wider">Mobile / Phone Contact</div>
                 <a href="tel:+919361872943" className="text-sm text-primary font-bold hover:underline block">
                   +91 93618 72943
+                </a>
+              </div>
+            </div>
+
+            {/* Official X / Twitter */}
+            <div className="flex items-start space-x-4">
+              <div className="bg-primary-tint p-3 rounded-xl flex-shrink-0 text-primary">
+                <Twitter className="w-5 h-5" />
+              </div>
+              <div className="font-sans space-y-1">
+                <div className="text-xs font-bold text-navy uppercase tracking-wider">Official X (Twitter)</div>
+                <a href="https://x.com/infinitytech26" target="_blank" rel="noopener noreferrer" className="text-sm text-primary font-bold hover:underline block">
+                  @infinitytech26
                 </a>
               </div>
             </div>

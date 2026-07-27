@@ -35,7 +35,7 @@ export default function Footer() {
             </div>
           </div>
           <div className="flex items-center space-x-4 pt-2">
-            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="Twitter">
+            <a href="https://x.com/infinitytech26" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="X (Twitter)">
               <Twitter className="w-5 h-5" />
             </a>
             <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="LinkedIn">
