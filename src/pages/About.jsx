@@ -240,24 +240,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="bg-navy py-20 md:py-28 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-primary/10 mix-blend-overlay" />
-        <div className="max-w-4xl mx-auto px-6 relative z-10 text-center space-y-8">
-          <h2 className="text-3xl md:text-5xl font-extrabold tracking-tight">
-            Interested in joining our team?
-          </h2>
-          <p className="text-slate-400 font-sans text-base max-w-md mx-auto leading-relaxed">
-            We are always searching for senior developers, designers, and DevOps engineers who value technical excellence.
-          </p>
-          <a href="/contact" className="inline-block">
-            <Button variant="primary" className="px-8 py-4 text-base" icon={ArrowRight}>
-              View Open Positions
-            </Button>
-          </a>
-        </div>
-      </section>
-
     </div>
   );
 }
