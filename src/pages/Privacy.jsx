@@ -10,7 +10,7 @@ export default function Privacy() {
     {
       icon: Eye,
       title: "1. Information We Collect",
-      content: `We collect information you provide directly to us when filling out our contact forms, requesting project proposals, subscribing to our newsletter, or communicating with us. This includes your name, email address (e.g. infinitytechnologies26@gmail.com), phone number (+91 93618 72943), company name, and project specifications.`
+      content: `We collect information you provide directly to us when filling out our contact forms, requesting project proposals, subscribing to our newsletter, or communicating with us. This includes your name, email address (e.g. infinitytech.admin@gmail.com), phone number (+91 93618 72943), company name, and project specifications.`
     },
     {
       icon: Server,
@@ -89,8 +89,8 @@ export default function Privacy() {
           <div className="space-y-1 text-sm font-sans pt-2">
             <div>
               <span className="text-slate-400">Email: </span>
-              <a href="mailto:infinitytechnologies26@gmail.com" className="text-primary font-bold hover:underline">
-                infinitytechnologies26@gmail.com
+              <a href="mailto:infinitytech.admin@gmail.com" className="text-primary font-bold hover:underline">
+                infinitytech.admin@gmail.com
               </a>
             </div>
             <div>

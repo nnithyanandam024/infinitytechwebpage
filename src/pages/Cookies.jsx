@@ -152,8 +152,8 @@ export default function Cookies() {
           </div>
           <p className="text-slate-300 text-sm font-sans leading-relaxed">
             You can also block or clear cookies via your browser settings at any time. For support or privacy questions, contact us at{' '}
-            <a href="mailto:infinitytechnologies26@gmail.com" className="text-primary font-bold hover:underline">
-              infinitytechnologies26@gmail.com
+            <a href="mailto:infinitytech.admin@gmail.com" className="text-primary font-bold hover:underline">
+              infinitytech.admin@gmail.com
             </a>.
           </p>
         </Card>

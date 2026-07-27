@@ -34,7 +34,7 @@ export default async function handler(req, res) {
   }
 
   const inquiryId = `INQ-${Date.now()}`;
-  const targetEmail = process.env.CONTACT_RECIPIENT_EMAIL || 'infinitytechnologies26@gmail.com';
+  const targetEmail = process.env.CONTACT_RECIPIENT_EMAIL || 'infinitytech.admin@gmail.com';
   const smtpUser = process.env.SMTP_USER || process.env.GMAIL_USER;
   const smtpPass = process.env.SMTP_PASS || process.env.GMAIL_APP_PASSWORD;
 
