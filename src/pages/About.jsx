@@ -12,6 +12,7 @@ export default function About() {
     {
       name: 'Suganth G',
       role: 'Lead Frontend Developer',
+      email: 'suganthg.infinitytech26@gmail.com',
       bio: 'Expert in modern React ecosystem, interactive UI architecture, and high-performance web applications.',
       initials: 'SG',
       linkedin: 'https://linkedin.com',
@@ -20,6 +21,7 @@ export default function About() {
     {
       name: 'Mithun R S',
       role: 'Full Stack Developer',
+      email: 'mithunrs.infinitytech26@gmail.com',
       bio: 'Specialist in end-to-end web setups, microservices, database design, and scalable client-server pipelines.',
       initials: 'MR',
       linkedin: 'https://linkedin.com',
@@ -28,6 +30,7 @@ export default function About() {
     {
       name: 'Sabareesh S S',
       role: 'Backend & Cloud Developer',
+      email: 'sabareeshss.infinitytech26@gmail.com',
       bio: 'Focuses on serverless backends, REST/GraphQL APIs, cloud infrastructure, and DevOps automation.',
       initials: 'SS',
       linkedin: 'https://linkedin.com',
@@ -36,8 +39,18 @@ export default function About() {
     {
       name: 'Nithyanandam N',
       role: 'Core Developer & Tech Lead',
+      email: 'nithyanandamn.infinitytech26@gmail.com',
       bio: 'Drives technical vision, system architecture, performance optimization, and developer workflow rigor.',
       initials: 'NN',
+      linkedin: 'https://linkedin.com',
+      github: 'https://github.com'
+    },
+    {
+      name: 'Kavin S',
+      role: 'Software & UI Engineer',
+      email: 'kavins.infinitytech26@gmail.com',
+      bio: 'Specializes in responsive web components, state management, and modern frontend user experiences.',
+      initials: 'KS',
       linkedin: 'https://linkedin.com',
       github: 'https://github.com'
     }
@@ -48,7 +61,7 @@ export default function About() {
       year: '2025',
       title: 'Agency Founded',
       desc: 'Infinity Technologies was established by Suganth G, Mithun R S, Sabareesh S S, and Nithyanandam N with a mission to deliver modern digital products.',
-      details: 'Assembled a core team of 4 dedicated developers, laying down foundational design systems and dev pipelines.'
+      details: 'Assembled core engineering team, laying down foundational design systems and dev pipelines.'
     },
     {
       year: '2025',
@@ -70,9 +83,9 @@ export default function About() {
     },
     {
       year: '2026',
-      title: 'Next-Gen Ecosystem',
-      desc: 'Pioneering reactive frontend architecture and AI-driven full-stack development workflows.',
-      details: 'Setting up new technology partnerships for upcoming enterprise client integrations.'
+      title: 'Team Expansion',
+      desc: 'Welcomed Kavin S to the core engineering team to expand our frontend engineering capabilities.',
+      details: 'Strengthening UI/UX engineering, accessibility benchmarks, and client support operations.'
     }
   ];
 
@@ -185,26 +198,29 @@ export default function About() {
           <Badge variant="primary">Core Team</Badge>
           <h2 className="text-3xl md:text-4xl font-extrabold text-navy">Meet our developers</h2>
           <p className="text-body text-base font-sans max-w-md mx-auto">
-            Four dedicated developers crafting fast, performant, and modern digital applications.
+            Five dedicated core developers crafting fast, performant, and modern digital applications.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
           {team.map((member, idx) => (
-            <Card key={idx} hoverScale={true} className="flex flex-col justify-between text-center">
-              <div className="space-y-6">
+            <Card key={idx} hoverScale={true} className="flex flex-col justify-between text-center p-6">
+              <div className="space-y-5">
                 
                 {/* Initials Circle */}
-                <div className="w-20 h-20 rounded-2xl bg-primary-tint border border-blue-100 mx-auto flex items-center justify-center">
-                  <span className="text-primary font-extrabold text-2xl font-sans">{member.initials}</span>
+                <div className="w-16 h-16 rounded-2xl bg-primary-tint border border-blue-100 mx-auto flex items-center justify-center">
+                  <span className="text-primary font-extrabold text-xl font-sans">{member.initials}</span>
                 </div>
 
-                <div className="space-y-2">
-                  <h3 className="font-sans font-bold text-lg text-navy">{member.name}</h3>
-                  <span className="text-xs font-semibold text-primary uppercase tracking-wider block">
+                <div className="space-y-1.5">
+                  <h3 className="font-sans font-bold text-base text-navy">{member.name}</h3>
+                  <span className="text-[11px] font-semibold text-primary uppercase tracking-wider block">
                     {member.role}
                   </span>
-                  <p className="text-body font-sans text-xs leading-relaxed">
+                  <a href={`mailto:${member.email}`} className="text-[11px] text-slate-500 font-sans hover:text-primary transition-colors block break-all pt-1">
+                    {member.email}
+                  </a>
+                  <p className="text-body font-sans text-xs leading-relaxed pt-2">
                     {member.bio}
                   </p>
                 </div>
@@ -212,14 +228,14 @@ export default function About() {
               </div>
 
               {/* Social Channels */}
-              <div className="flex items-center justify-center space-x-4 pt-6 border-t border-border mt-6 text-slate-400">
-                <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+              <div className="flex items-center justify-center space-x-3 pt-4 border-t border-border mt-4 text-slate-400">
+                <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="LinkedIn">
                   <Linkedin className="w-4 h-4" />
                 </a>
-                <a href={member.github} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors">
+                <a href={member.github} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="GitHub">
                   <Github className="w-4 h-4" />
                 </a>
-                <a href="/contact" className="hover:text-primary transition-colors">
+                <a href={`mailto:${member.email}`} className="hover:text-primary transition-colors" aria-label="Email">
                   <MessageSquare className="w-4 h-4" />
                 </a>
               </div>

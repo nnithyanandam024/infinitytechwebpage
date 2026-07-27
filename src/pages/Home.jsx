@@ -18,15 +18,15 @@ export default function Home() {
   const stats = [
     { value: '15+', label: 'Projects Shipped' },
     { value: '100%', label: 'On-Time Delivery' },
-    { value: '4', label: 'Core Developers' },
+    { value: '5', label: 'Core Developers' },
     { value: '99.9%', label: 'Uptime Achieved' }
   ];
 
   const features = [
-    { title: 'Agile Developer Sprints', desc: 'Direct daily access to our 4-developer core engineering team with weekly demos and live drops.', icon: Zap },
+    { title: 'Agile Developer Sprints', desc: 'Direct daily access to our 5-developer core engineering team with weekly demos and live drops.', icon: Zap },
     { title: 'Security First', desc: 'We build with strict code reviews, SOC2 compliance guidelines, and continuous automated security checks.', icon: Shield },
     { title: 'Modern Tech Stack', desc: 'High-performance applications built on React, Vite, Node.js, and serverless cloud clusters.', icon: Layers },
-    { title: 'Dedicated Tech Leads', desc: 'Direct channels to Suganth G, Mithun R S, Sabareesh S S, and Nithyanandam N for seamless collaboration.', icon: Users }
+    { title: 'Dedicated Tech Leads', desc: 'Direct channels to Suganth G, Mithun R S, Sabareesh S S, Nithyanandam N, and Kavin S for seamless collaboration.', icon: Users }
   ];
 
   return (

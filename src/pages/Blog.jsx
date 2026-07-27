@@ -187,17 +187,53 @@ Avoid building a single massive \`main.tf\` file containing your VPC, databases,
       gradient: 'from-cyan-600 via-blue-600 to-indigo-800',
       content: `
 ### A Message from Our Core Team
-We are thrilled to announce the official launch of Infinity Technologies as a fresh, modern software engineering agency founded by Suganth G, Mithun R S, Sabareesh S S, and Nithyanandam N.
+We are thrilled to announce the official launch of Infinity Technologies as a fresh, modern software engineering agency founded by Suganth G, Mithun R S, Sabareesh S S, Nithyanandam N, and Kavin S.
 
 Our team brings deep expertise across modern frontend ecosystems, robust backend microservices, cloud DevOps, and AI integrations. We established Infinity Technologies to deliver high-performance software with zero latency and clean code architecture.
 
 ---
 
 ### Our Vision & Core Principles
-As a nimble team of expert developers, we operate with maximum transparency and speed:
+As a nimble team of 5 expert developers, we operate with maximum transparency and speed:
 1. **Direct Developer Communication**: Speak directly with the developers writing your code.
 2. **Bleeding-Edge Tech Stack**: Building with React 19, Vite, Tailwind, Node.js, and Serverless Cloud.
 3. **Uncompromising Technical Rigor**: Automated testing, strict design tokens, and sub-100ms API benchmarks.
+      `
+    },
+    {
+      id: 'ui-accessibility',
+      featured: false,
+      title: 'Modern Web Accessibility: Building Inclusive & WCAG Compliant UIs',
+      category: 'UI/UX Design',
+      tags: ['Accessibility', 'React 19', 'WCAG'],
+      excerpt: 'Learn key techniques for building fully accessible ARIA patterns, keyboard navigation flows, and color contrast compliance in modern React.',
+      date: 'July 26, 2026',
+      readTime: '4 min read',
+      author: 'Kavin S',
+      role: 'Software & UI Engineer',
+      authorAvatar: 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=120&q=80',
+      gradient: 'from-teal-500 via-emerald-600 to-green-700',
+      content: `
+### Why Accessibility Matters for Modern Applications
+Building for accessibility (a11y) is no longer an afterthought—it is a core software engineering requirement. WCAG 2.1 AA compliance ensures your application is usable by everyone, including people relying on screen readers and keyboard navigation.
+
+---
+
+### Key Accessibility Standards We Implement
+1. **Semantic HTML First**: Prefer native HTML elements (\`<button>\`, \`<nav>\`, \`<main>\`) over arbitrary \`<div>\` tags with click handlers.
+2. **Focus Rings & Trapping**: Ensure interactive modals lock and manage keyboard focus correctly using focus traps.
+3. **Color Contrast Ratios**: Guarantee a minimum contrast ratio of 4.5:1 for body text against backgrounds.
+
+\`\`\`javascript
+// Accessible Button Pattern with Keyboard Support
+<button
+  type="button"
+  aria-label="Submit Form"
+  className="focus:ring-2 focus:ring-primary focus:outline-none"
+>
+  Submit
+</button>
+\`\`\`
       `
     }
   ];
