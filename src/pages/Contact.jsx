@@ -113,7 +113,7 @@ export default function Contact() {
               </div>
               <div className="font-sans space-y-1">
                 <div className="text-xs font-bold text-navy uppercase tracking-wider">Client Inquiries</div>
-                <a href="mailto:infinitytech.admin@gmail.com" className="text-sm text-primary font-bold hover:underline">
+                <a href="mailto:infinitytech.admin@gmail.com" className="text-sm text-primary font-bold hover:underline break-all">
                   infinitytech.admin@gmail.com
                 </a>
               </div>

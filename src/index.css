@@ -23,16 +23,40 @@
 }
 
 @layer base {
-  body {
+  html, body {
     @apply bg-background text-body font-sans antialiased;
+    overflow-x: hidden;
+    width: 100%;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
   }
 
   h1, h2, h3, h4, h5, h6 {
     @apply text-navy font-bold;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  img, svg, video, iframe {
+    max-width: 100%;
+    height: auto;
   }
 }
 
-/* Custom Utilities or styling for components if necessary */
+/* Mobile responsive helper classes */
+.break-mobile-words {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 .backdrop-blur-md {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);

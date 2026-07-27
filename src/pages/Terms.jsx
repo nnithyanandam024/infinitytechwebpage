@@ -89,7 +89,7 @@ export default function Terms() {
           <div className="space-y-1 text-sm font-sans pt-2">
             <div>
               <span className="text-slate-400">Email: </span>
-              <a href="mailto:infinitytech.admin@gmail.com" className="text-primary font-bold hover:underline">
+              <a href="mailto:infinitytech.admin@gmail.com" className="text-primary font-bold hover:underline break-all">
                 infinitytech.admin@gmail.com
               </a>
             </div>

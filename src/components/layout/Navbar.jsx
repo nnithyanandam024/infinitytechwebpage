@@ -21,13 +21,21 @@ export default function Navbar() {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Close mobile menu when route changes
+  // Close mobile menu on route change & toggle body scroll
+  useEffect(() => {
+    setIsOpen(false);
+  }, [location.pathname]);
+
   useEffect(() => {
     if (isOpen) {
-      // eslint-disable-next-line react-hooks/set-state-in-effect
-      setIsOpen(false);
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
     }
-  }, [location, isOpen]);
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [isOpen]);
 
   const navLinks = [
     { name: 'Services', path: '/services' },
@@ -40,16 +48,16 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-        scrolled
-          ? 'bg-white/80 backdrop-blur-md border-b border-border shadow-soft'
+        scrolled || isOpen
+          ? 'bg-white/95 backdrop-blur-md border-b border-border shadow-soft'
           : 'bg-transparent border-b border-transparent'
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center space-x-2 text-navy hover:opacity-90 transition-opacity">
-          <InfinityIcon className="w-8 h-8 text-primary" strokeWidth={2.5} />
-          <span className="font-sans font-extrabold text-xl tracking-tight text-navy">
+        <Link to="/" className="flex items-center space-x-2 text-navy hover:opacity-90 transition-opacity min-w-0">
+          <InfinityIcon className="w-7 h-7 sm:w-8 sm:h-8 text-primary flex-shrink-0" strokeWidth={2.5} />
+          <span className="font-sans font-extrabold text-lg sm:text-xl tracking-tight text-navy truncate">
             Infinity Technologies
           </span>
         </Link>
@@ -85,7 +93,7 @@ export default function Navbar() {
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden text-navy hover:text-primary transition-colors focus:outline-none"
+          className="md:hidden text-navy hover:text-primary transition-colors focus:outline-none p-2 rounded-lg hover:bg-slate-100"
           aria-label="Toggle Menu"
         >
           {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -102,15 +110,16 @@ export default function Navbar() {
             transition={{ duration: 0.25 }}
             className="md:hidden bg-white border-b border-border shadow-soft overflow-hidden"
           >
-            <div className="flex flex-col px-6 py-6 space-y-4">
+            <div className="flex flex-col px-6 py-6 space-y-4 max-h-[calc(100vh-80px)] overflow-y-auto">
               {navLinks.map((link) => (
                 <NavLink
                   key={link.name}
                   to={link.path}
+                  onClick={() => setIsOpen(false)}
                   className={({ isActive }) =>
-                    `font-sans font-semibold text-base py-2 transition-colors duration-200 ${
+                    `font-sans font-semibold text-lg py-2.5 transition-colors duration-200 border-b border-slate-100 ${
                       isActive
-                        ? 'text-primary'
+                        ? 'text-primary font-bold'
                         : 'text-body hover:text-navy'
                     }`
                   }
@@ -118,12 +127,15 @@ export default function Navbar() {
                   {link.name}
                 </NavLink>
               ))}
-              <Link
-                to="/contact"
-                className="bg-primary hover:bg-primary-hover text-white py-3 rounded-button font-sans font-bold text-base transition-colors duration-200 text-center w-full shadow-soft"
-              >
-                Get in touch
-              </Link>
+              <div className="pt-2">
+                <Link
+                  to="/contact"
+                  onClick={() => setIsOpen(false)}
+                  className="bg-primary hover:bg-primary-hover text-white py-3.5 rounded-button font-sans font-bold text-base transition-colors duration-200 text-center block w-full shadow-soft"
+                >
+                  Get in touch
+                </Link>
+              </div>
             </div>
           </motion.div>
         )}

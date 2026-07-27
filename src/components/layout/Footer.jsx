@@ -22,8 +22,8 @@ export default function Footer() {
           </p>
           <div className="space-y-2 text-sm font-sans">
             <div className="flex items-center space-x-2">
-              <Mail className="w-4 h-4 text-primary" />
-              <a href="mailto:infinitytech.admin@gmail.com" className="hover:text-white transition-colors">
+              <Mail className="w-4 h-4 text-primary flex-shrink-0" />
+              <a href="mailto:infinitytech.admin@gmail.com" className="hover:text-white transition-colors break-all">
                 infinitytech.admin@gmail.com
               </a>
             </div>
