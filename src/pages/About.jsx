@@ -217,7 +217,11 @@ export default function About() {
                   <span className="text-[11px] font-semibold text-primary uppercase tracking-wider block">
                     {member.role}
                   </span>
-                  <a href={`mailto:${member.email}`} className="text-[11px] text-slate-500 font-sans hover:text-primary transition-colors block break-all pt-1">
+                  <a
+                    href={`mailto:${member.email}`}
+                    title={member.email}
+                    className="text-[10px] text-slate-500 font-sans font-medium hover:text-primary transition-colors block whitespace-nowrap overflow-hidden text-ellipsis pt-1"
+                  >
                     {member.email}
                   </a>
                   <p className="text-body font-sans text-xs leading-relaxed pt-2">
