@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Award, Target, Rocket, Calendar, ArrowRight, Github, Linkedin, MessageSquare } from 'lucide-react';
+import { Award, Target, Rocket, Calendar, ArrowRight, Linkedin, MessageSquare } from 'lucide-react';
 import Badge from '../components/ui/Badge';
 import Card from '../components/ui/Card';
 import Button from '../components/ui/Button';
@@ -15,8 +15,7 @@ export default function About() {
       email: 'suganthg.infinitytech26@gmail.com',
       bio: 'Expert in modern React ecosystem, interactive UI architecture, and high-performance web applications.',
       initials: 'SG',
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com'
+      linkedin: 'https://linkedin.com'
     },
     {
       name: 'Mithun R S',
@@ -24,8 +23,7 @@ export default function About() {
       email: 'mithunrs.infinitytech26@gmail.com',
       bio: 'Specialist in end-to-end web setups, microservices, database design, and scalable client-server pipelines.',
       initials: 'MR',
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com'
+      linkedin: 'https://linkedin.com'
     },
     {
       name: 'Sabareesh S S',
@@ -33,8 +31,7 @@ export default function About() {
       email: 'sabareeshss.infinitytech26@gmail.com',
       bio: 'Focuses on serverless backends, REST/GraphQL APIs, cloud infrastructure, and DevOps automation.',
       initials: 'SS',
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com'
+      linkedin: 'https://linkedin.com'
     },
     {
       name: 'Nithyanandam N',
@@ -42,8 +39,7 @@ export default function About() {
       email: 'nithyanandamn.infinitytech26@gmail.com',
       bio: 'Drives technical vision, system architecture, performance optimization, and developer workflow rigor.',
       initials: 'NN',
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com'
+      linkedin: 'https://linkedin.com'
     },
     {
       name: 'Kavin S',
@@ -51,8 +47,7 @@ export default function About() {
       email: 'kavins.infinitytech26@gmail.com',
       bio: 'Specializes in responsive web components, state management, and modern frontend user experiences.',
       initials: 'KS',
-      linkedin: 'https://linkedin.com',
-      github: 'https://github.com'
+      linkedin: 'https://linkedin.com'
     }
   ];
 
@@ -235,9 +230,6 @@ export default function About() {
               <div className="flex items-center justify-center space-x-3 pt-4 border-t border-border mt-4 text-slate-400">
                 <a href={member.linkedin} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="LinkedIn">
                   <Linkedin className="w-4 h-4" />
-                </a>
-                <a href={member.github} target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors" aria-label="GitHub">
-                  <Github className="w-4 h-4" />
                 </a>
                 <a href={`mailto:${member.email}`} className="hover:text-primary transition-colors" aria-label="Email">
                   <MessageSquare className="w-4 h-4" />

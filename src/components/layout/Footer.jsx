@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Infinity as InfinityIcon, Twitter, Linkedin, Github, Mail, Phone } from 'lucide-react';
+import { Infinity as InfinityIcon, Twitter, Linkedin, Mail, Phone } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -40,9 +40,6 @@ export default function Footer() {
             </a>
             <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="LinkedIn">
               <Linkedin className="w-5 h-5" />
-            </a>
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="hover:text-primary transition-colors text-slate-400" aria-label="GitHub">
-              <Github className="w-5 h-5" />
             </a>
           </div>
         </div>
